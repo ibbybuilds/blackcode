@@ -1,7 +1,7 @@
 import styles from "./ConfiguratorCallout.module.css";
 
 const ConfiguratorCallout = () => {
-  return <div>ConfiguratorCallout</div>;
+  return <div className={styles.container}>ConfiguratorCallout</div>;
 };
 
 export default ConfiguratorCallout;

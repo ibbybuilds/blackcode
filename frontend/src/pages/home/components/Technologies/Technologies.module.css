@@ -1,0 +1,58 @@
+.container {
+  position: relative;
+  scroll-snap-align: start;
+  height: 100vh;
+  width: 100%;
+}
+
+.backgroundVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+  opacity: 0.29;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  z-index: 2;
+}
+
+.content {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.content .top,
+.content .bottom {
+  flex: 1;
+}
+
+.top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-direction: column;
+}
+
+.top span {
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+.bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
