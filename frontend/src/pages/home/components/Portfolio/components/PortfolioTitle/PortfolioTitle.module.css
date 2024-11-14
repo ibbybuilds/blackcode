@@ -19,8 +19,8 @@ video {
 }
 
 .clipped-video {
-  -webkit-clip-path: url(#text-overlay);
-  clip-path: url(#text-overlay);
+  -webkit-clip-path: url(#text-overlay-portfolio);
+  clip-path: url(#text-overlay-portfolio);
 }
 
 .svg {
@@ -36,9 +36,11 @@ video {
 }
 
 .svg text {
-  font-size: 15.625rem;
+  text-transform: uppercase;
+  font-size: 8.625rem;
+  font-weight: bold;
 }
 
 .bottomWord {
-  transform: translateY(14.375rem);
+  transform: translateY(8.375rem);
 }

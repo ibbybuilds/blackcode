@@ -1,7 +1,7 @@
-import styles from "./GlobalPresenceTitle.module.css";
-import backgroundVideoTitle from "../../../../../../assets/background/wordsBackground/GlobalLetters.mp4";
+import styles from "./PortfolioTitle.module.css";
+import backgroundVideoTitle from "../../../../../../assets/background/wordsBackground/PortfolioTitleVideo.mp4";
 
-const GlobalPresenceTitle = () => {
+const PortfolioTitle = () => {
   return (
     <div className={styles.wrapper}>
       <div className={`${styles.videoContainer} ${styles["clipped-video"]}`}>
@@ -14,18 +14,18 @@ const GlobalPresenceTitle = () => {
         ></video>
       </div>
       <svg className={styles.svg}>
-        <clipPath id="text-overlay" className={styles.clip}>
-          <text x="50%" y="40%" textAnchor="middle" dominantBaseline="middle">
-            GLOBAL
+        <clipPath id="text-overlay-portfolio" className={styles.clip}>
+          <text x="50%" y="20%" textAnchor="middle" dominantBaseline="middle">
+            Premium
           </text>
           <text
             x="50%"
-            y="40%"
+            y="20%"
             textAnchor="middle"
             dominantBaseline="middle"
             className={styles.bottomWord}
           >
-            PRESENCE
+            Clients
           </text>
         </clipPath>
       </svg>
@@ -33,4 +33,4 @@ const GlobalPresenceTitle = () => {
   );
 };
 
-export default GlobalPresenceTitle;
+export default PortfolioTitle;

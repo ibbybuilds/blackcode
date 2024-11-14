@@ -1,8 +1,8 @@
-import GlobalPresenceTitle from "./components/GlobalPresenceTitle/GlobalPresenceTitle";
-import styles from "./GlobalPresence.module.css";
-import backgroundVideo from "../../../../assets/background/GlobalPresence.mp4";
+import styles from "./Location.module.css";
+import backgroundVideo from "../../../../assets/background/Location.mp4";
+import LocationTitle from "./components/GlobalPresenceTitle/LocationTitle";
 
-const GlobalPresence = () => {
+const Location = () => {
   return (
     <div className={styles.container}>
       <video className={styles.backgroundVideo} autoPlay loop muted playsInline>
@@ -10,11 +10,11 @@ const GlobalPresence = () => {
       </video>
       <div className={styles.overlay}>
         <div className={styles.content}>
-          <GlobalPresenceTitle />
+          <LocationTitle />
         </div>
       </div>
     </div>
   );
 };
 
-export default GlobalPresence;
+export default Location;
