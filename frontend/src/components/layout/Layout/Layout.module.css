@@ -1,0 +1,6 @@
+.container {
+  /*   scroll-snap-type: y mandatory; */ /* TODO: Reactivate this after developing */
+  height: 100vh;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}

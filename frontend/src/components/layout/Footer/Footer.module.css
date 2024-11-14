@@ -1,0 +1,48 @@
+.footer {
+  width: 100%;
+}
+
+.dark {
+  /* TODO: Update colors with actual ones */
+  background-color: #111;
+  color: #fff;
+}
+
+.white {
+  /* TODO: Update colors with actual ones */
+  background-color: #fff;
+  color: #111;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.socialLinks {
+  display: flex;
+}
+
+.socialIcon {
+  color: #ffffff; /* TODO: Update color with actual one */
+}
+
+.rightSection {
+  display: flex;
+}
+
+.linkSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.link {
+  color: #ffffff; /* TODO: Update color with actual one */
+  text-decoration: none;
+}
